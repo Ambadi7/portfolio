@@ -1,51 +1,68 @@
 export const Data = [
-    {
-        "id":1,
-        "projectName" : "Ecommerce (Ongoing no live demo)",
-        "description" : "Implemented role‑based authentication with customer and admin logins, enabling full admin CRUD operations for product management.Product browsing includes filtering, and core cart features are active—payment integration is next.",
-        "image" : "/images/ecom.webp",
-        "liveLink" :"https://github.com/Ambadi7/ecommerce.git",
-        "gitHubRepo" :"https://github.com/Ambadi7/ecommerce.git"
-        
-    },
-    {
-        "id":2,
-        "projectName" : "Todo-List",
-        "description" : "A simple and responsive Todo List application built with React. This app allows users to add, delete, and edit tasks. ",
-        "image" : "/images/project-todo-list.jpg",
-        "liveLink" :"https://a-react-todolist.netlify.app/",
-        "gitHubRepo" :"https://github.com/Ambadi7/react-todo-list.git"
-    },
-    {
-        "id":3,
-        "projectName" : "GitHub Profile Finder",
-        "description" : "A React-based web application to search and view GitHub profiles. This application allows users to enter a GitHub username, fetch the profile details, and display relevant information, such as the profile picture, repositories, and more.",
-        "image" : "/images/project-github-profile-finder.jpg",
-        "liveLink" :"https://a-github-profile-finder.netlify.app/",
-        "gitHubRepo" :"https://github.com/Ambadi7/react-GitHub-profileFinder.git"
-    },
-    {
-        "id":4,
-        "projectName" : "Calculator",
-        "description" : "A simple yet fully responsive calculator app built using React and Tailwind CSS. This app leverages React's useState hook for state management and eval() function to evaluate mathematical expressions.",
-        "image" : "/images/project-calculator.jpg",
-        "liveLink" :"https://a-react-calculator.netlify.app/",
-        "gitHubRepo" :"https://github.com/Ambadi7/react-calculator.git"
-    },
-    {
-        "id":5,
-        "projectName" : "Product-List",
-        "description" : "A simple and responsive online store built using React. This project fetches product data from the FakeStoreAPI and displays it in a user-friendly and responsive UI. ",
-        "image" : "/images/project-product-list.jpg",
-        "liveLink" :"https://a-store-api.netlify.app/",
-        "gitHubRepo" :"https://github.com/Ambadi7/storeAPI.git"
-    },
-    {
-        "id":6,
-        "projectName" : "VS-Code(Clone)",
-        "description" : "Responsive VS Code clone design built with HTML and Tailwind CSS. It mimics the VS Code interface with a mobile-friendly layout, though functionality is not yet implemented.",
-        "image" : "/images/project-vs-clone.jpg",
-        "liveLink" :"https://a-vs-clone.netlify.app/",
-        "gitHubRepo" :"https://github.com/Ambadi7/vs-code-clone.git"
-    }
-]
+  {
+    id: 1,
+    projectName: "Ecommerce Platform",
+    status: "In Progress",
+    description:
+      "Implemented role-based authentication with customer and admin logins, enabling full admin CRUD operations for product management. Product browsing includes filtering, and core cart features are active—payment integration is next.",
+    image: "/images/ecom.webp",
+    liveLink: null,
+    gitHubRepo: "https://github.com/Ambadi7/ecommerce.git",
+    tech: ["React", "Node.js", "Express", "MongoDB"],
+  },
+  {
+    id: 2,
+    projectName: "Todo-List App",
+    status: "Live",
+    description:
+      "A clean and responsive Todo List application built with React that allows users to add, edit, and delete tasks effortlessly with instant UI updates.",
+    image: "/images/project-todo-list.jpg",
+    liveLink: "https://a-react-todolist.netlify.app/",
+    gitHubRepo: "https://github.com/Ambadi7/react-todo-list.git",
+    tech: ["React", "Tailwind CSS"],
+  },
+  {
+    id: 3,
+    projectName: "GitHub Profile Finder",
+    status: "Live",
+    description:
+      "A React-based web application to search and inspect GitHub profiles. Fetches live profile details via the GitHub API and displays avatar, bio, followers, and public repositories.",
+    image: "/images/project-github-profile-finder.jpg",
+    liveLink: "https://a-github-profile-finder.netlify.app/",
+    gitHubRepo: "https://github.com/Ambadi7/react-GitHub-profileFinder.git",
+    tech: ["React", "GitHub API", "CSS"],
+  },
+  {
+    id: 4,
+    projectName: "React Calculator",
+    status: "Live",
+    description:
+      "A sleek, fully responsive calculator app built with React and Tailwind CSS, using state management for real-time mathematical expression evaluation.",
+    image: "/images/project-calculator.jpg",
+    liveLink: "https://a-react-calculator.netlify.app/",
+    gitHubRepo: "https://github.com/Ambadi7/react-calculator.git",
+    tech: ["React", "Tailwind CSS"],
+  },
+  {
+    id: 5,
+    projectName: "Product-List Store",
+    status: "Live",
+    description:
+      "A responsive online store interface built with React that fetches and renders product catalog data from FakeStoreAPI in a user-friendly storefront layout.",
+    image: "/images/project-product-list.jpg",
+    liveLink: "https://a-store-api.netlify.app/",
+    gitHubRepo: "https://github.com/Ambadi7/storeAPI.git",
+    tech: ["React", "REST API", "Tailwind CSS"],
+  },
+  {
+    id: 6,
+    projectName: "VS Code UI Clone",
+    status: "Live",
+    description:
+      "Responsive Visual Studio Code interface clone built with semantic HTML and Tailwind CSS, faithfully recreating the editor layout with mobile-friendly breakpoints.",
+    image: "/images/project-vs-clone.jpg",
+    liveLink: "https://a-vs-clone.netlify.app/",
+    gitHubRepo: "https://github.com/Ambadi7/vs-code-clone.git",
+    tech: ["HTML5", "Tailwind CSS"],
+  },
+];
