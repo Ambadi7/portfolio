@@ -1,48 +1,39 @@
-
-import { motion } from 'framer-motion'
+import { motion as Motion } from "framer-motion";
 
 const CodeLoading = () => {
-  
   return (
-    
-    <div >
-        {/* Loading code image */}
-        <motion.div
-        initial={{ opacity :0, scale :0}}
-        animate={{opacity : [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1] , scale : [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1]}}
-        
-        transition={{duration :1.5 , ease :'easeOut'}}
-         className='flex relative justify-center items-center '>
-          
-          <img src="/images/loadingLogo.webp"  className='h-30  md:h-[300px]' alt="" loading='eager'/>
+    <div className="relative flex flex-col items-center gap-6">
+      <Motion.div
+        initial={{ opacity: 0, scale: 0.85 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ duration: 0.45, ease: "easeOut" }}
+        className="relative flex items-center justify-center rounded-2xl border border-white/10 bg-white/[0.03] p-5 shadow-2xl shadow-sky-500/10 backdrop-blur-xl"
+      >
+        <img
+          src="/images/loadingLogo.webp"
+          className="h-20 w-20 object-contain sm:h-24 sm:w-24"
+          alt="Ambadi Logo"
+          loading="eager"
+        />
+      </Motion.div>
 
-          
-        </motion.div>
-        <div className='flex justify-center items-center gap-6 md:gap-16 lg:gap-16 pt-8 md:pt-10 lg:pt-15 '>
-          {/* 3dot loading */}
-            <motion.div
-            initial={{opacity :1 , y :0}}
-            animate={{opacity:[1,1,1] ,y:[0,-10,0,0]}}
-            transition={{duration:1.5}}
-            className='w-5 md:w-8 lg:w-10 h-5 md:h-8 lg:h-10  shadow-[0_1px_13px_#38bdf8] rounded-full bg-sky-400 animate-pulse'> 
-            </motion.div>
-            <motion.div
-            initial={{opacity :1 , y :0}}
-            animate={{opacity:[0.5,1,1] ,y:[0,0,-10,0]}}
-            whileInView={{}}
-            transition={{duration:1.5}}
-            className='w-5 md:w-8 lg:w-10 h-5 md:h-8 lg:h-10  shadow-[0_1px_13px_#38bdf8] rounded-full bg-sky-400 animate-pulse'> 
+      <div className="flex flex-col items-center gap-3">
+        <p className="font-mono text-sm tracking-widest text-slate-300">
+          <span className="text-sky-400">&lt;/&gt;</span> AMBADI K R
+        </p>
 
-            </motion.div>
-            <motion.div
-            initial={{opacity :1 , y :0}}
-            animate={{opacity:[0.5,1,1] ,y:[0,0,0,-10,0]}}
-            transition={{duration:1.5}}
-            className='w-5 md:w-8 lg:w-10 h-5 md:h-8 lg:h-10  shadow-[0_1px_13px_#38bdf8] rounded-full bg-sky-400 animate-pulse'></motion.div>
-            
+        {/* Sleek progress bar */}
+        <div className="h-1 w-44 overflow-hidden rounded-full bg-white/10">
+          <Motion.div
+            initial={{ x: "-100%" }}
+            animate={{ x: "0%" }}
+            transition={{ duration: 0.95, ease: "easeInOut" }}
+            className="h-full w-full rounded-full bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-400"
+          />
         </div>
+      </div>
     </div>
-  )
-}
+  );
+};
 
-export default CodeLoading
+export default CodeLoading;

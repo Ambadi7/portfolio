@@ -1,34 +1,20 @@
-import React from 'react'
-import { useState,useEffect } from 'react'
-import CodeLoading from './CodeLoading';
-import { motion } from 'framer-motion';
+import { motion as Motion } from "framer-motion";
+import CodeLoading from "./CodeLoading";
 
 const Loading_Screen = () => {
-  const [background,setBackground] = useState(false)
-
-  // useeffect for activation of background color  blue
-  useEffect(()=>{
-    const backgroundTimer = setTimeout(()=>{
-      setBackground(true);
-    },1800);
-
-    return () => clearTimeout(backgroundTimer);
-  },[]);
   return (
-    <div className='bg-black h-dvh md:h-screen'>
-      {/* blue screen animation and loading screen */}
-      <motion.div 
-      initial={{}}
-      animate={{height:"4rem"}}
-      transition={{delay:2,duration:0.43, ease:`easeIn`}}
-      className={`flex justify-center items-center  h-screen w-full  text-xl ${background ? "bg-sky-400":""}`}>
-          <div className={`${background ? "hidden":"flex"}`}>
-              <CodeLoading/>
-          </div>
-      </motion.div>
-    </div>
-      
-  )
-}
+    <Motion.div
+      initial={{ opacity: 1 }}
+      exit={{ opacity: 0, y: -12 }}
+      transition={{ duration: 0.35, ease: "easeInOut" }}
+      className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#060913] px-6"
+    >
+      <div className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div className="absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-sky-500/15 blur-3xl" />
+      </div>
+      <CodeLoading />
+    </Motion.div>
+  );
+};
 
-export default Loading_Screen
+export default Loading_Screen;
